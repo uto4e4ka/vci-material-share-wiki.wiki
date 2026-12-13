@@ -17,7 +17,7 @@
 | `deadline_at` | ISO 8601 UTC | Срок актуальности. Всегда задан |
 | `desired_date` | YYYY-MM-DD | Желаемая дата. Всегда задана |
 | `desired_time` | HH:MM \| null | Желаемое время |
-| `sale_type` | enum | Всегда `removal` |
+| `sale_type` | enum | Всегда для заявки на вывоз `removal`. Поле отдается только в том случае, если оно заведено в общем контракте „Лоты [BE]“ §2 |
 | `has_deals` | boolean | Есть сделка любого статуса по строкам |
 | `has_active_deals` | boolean | Есть сделка `proposed/requested/confirmed` |
 | `status` | enum | `active`, `fulfilled`, `expired`, `cancelled`, `blocked` |
