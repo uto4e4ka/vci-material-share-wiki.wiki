@@ -73,6 +73,6 @@
 | REQ-CAN-02 | Позиция снова свободна | К | Пройден | — | ui_status = free, ui_status_label = свободна |
 | REQ-CAN-03 | Повторное снятие cancelled | О | Пройден | — | 409 Conflict: «Request unavailable» |
 | REQ-CAN-04 | Снятие expired | К | Пройден | — | 409 Conflict |
-| REQ-CAN-05 | Снятие при активной сделке | К | Пройден, нет фикстуры | — | 409 Conflict: «Unable to cancel: request has active deals» |
+| REQ-CAN-05 | Снятие при активной сделке | К | Пройден| — | 409 Conflict: «Unable to cancel: request has active deals» |
 | REQ-CAN-06 | IDOR и смешение контекстов при снятии | К | Пройден | — | 404 Not Found |
 | REQ-CAN-07 | Повторная публикация позиции после снятия | О | Пройден | — | 201 Created |
